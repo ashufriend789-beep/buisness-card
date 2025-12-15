@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Buisness Card</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="card italic">
+            <img 
+                class="profile-img" 
+                src="aashu.jpg" 
+                alt="aashutosh image looking at camara wearing a colorful tshirt and having cream background">
+            <div>
+                <h3>Aashutosh Kumar</h3>
+                <p>CSE Student</p>
+                <h4>Member of World Coding Community</h4>
+                <h5>Rajgir, Nalanda</h5>
+            </div>
+        </div>
+    </body>
+</html>
+
+
+
+<!--
+Things that i learned in it
+1.Use of alt attribute to describe image and it's profits.
+2.THere are many attribute in image tag, so for readibility purpose, I put the attribute in that format.
+2.1 Make the image smaller by using width:150 px as it was large.
+
+
+3.Changes i made/Making the card out of background:
+1.By wrapping the card into a div and providing a suitable class name
+2.giving it a solid blue border
+
+4.Using display: flex; that convert the direct childern to the column layout in horizontal direction (defalut).
+For our buisness card we need two child format one for the image and other for the details about it.
+ 
+
+5.utility class: define a class specific to one property and apply it whenever it needed.
+1.how does it is going to apply property on parent/children.
+2.how does it property get effected on parent/children based on the inheritace thing that they shown.
+
+6.Now we need to center the card.And also provide a fix width.
+since we did display:flex; flex are like block it takes full space 
+            then add width:150px;, it will fix the width of card then apply margin-left/right/:auto to center it.
+
+            using display:flex;        
+internally does  display: block;        /* OUTSIDE behavior */
+                 display: flex;         /* INSIDE behavior */
+                 flex-direction: row;   /* DEFAULT */
+to the card.
+
+
+
+7.Centering the text of the card by using inheritance 
+using text-align:center; and giving it to class="card" selector it will make all the inline content like text to the center.
+
+8.web safe font
+font stacks
+by using font-family:
+
+
+9.Margin/Padding shorthand ,(way to write margin/padding shorthand values)
+
+-->

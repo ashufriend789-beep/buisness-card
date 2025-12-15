@@ -1,0 +1,30 @@
+body{
+    margin:20px;
+    font-family:Verdana,Geneva,Tahoma,sans-serif;
+}
+/*Image was so big so i set it to 150 px by using a class selector.*/
+.profile-img{
+    width:150px;
+}
+
+.card{  
+    padding:20px;/*Provign some padding so that elemnts didn't touch the border.*/
+    display: flex;
+    justify-content: space-around;/*Adding some space between the flex childeren*/
+    width:400px;
+    /* margin-left:auto;
+    margin-right:auto; */
+    margin:0 auto;
+    text-align:center;/*it will make the inline items to the center example the text items.*/
+    color:#274c77;
+    background:#e7ecef;
+    border-bottom: 10px solid #6096ba;
+}
+
+.italic{
+    font-style: italic;
+}
+
+.utility-border{
+    border:1px dotted blue;
+}
